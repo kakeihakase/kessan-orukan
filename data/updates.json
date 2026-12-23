@@ -1,6 +1,12 @@
 {
  "updates": [
   {
+   "date": "2026-12-24",
+   "companyId": "",
+   "companyName": "",
+   "summary": "登録済み上位銘柄のうち10社（Palantir Technologies、Palo Alto Networks、GE Aerospace、KLA Corporation、Gilead Sciences、Amphenol、PepsiCo、Welltower、Citigroup、Abbott Laboratories）に過去3期データと解説を登録し分析済みにした（S&P500サイトと同出典・同数値、単位は百万米ドルに換算）。Citigroupは金融業態のため営業利益を省略、WelltowerはREITである旨を注記。"
+  },
+  {
    "date": "2026-12-23",
    "companyId": "",
    "companyName": "",
