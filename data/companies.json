@@ -4090,19 +4090,67 @@
    "name": "Commonwealth Bank of Australia",
    "code": "CBA.AX",
    "group": "オーストラリア・金融",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。オーストラリアの金融銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。オーストラリア最大手の総合銀行で、個人・事業者・機関向け銀行業務を展開し、報告通貨は豪ドル（AUD）。銀行業のため営業利益の概念はなく、営業収益（cash basis）と純利益で見る。",
+   "commentary": "数字：営業収益（cash basis、継続事業）は271.7億AUD→284.7億AUD→302.2億AUD、法定純利益（株主持分帰属）は93.9億AUD→101.2億AUD→108.7億AUDと増えた。cash basis純利益はFY2026に109.8億AUDだった。理由：会社はFY2026について、貸出残高の伸びと概ね安定した基礎的純金利マージン（2.05%、FY2024は1.99%、FY2025は2.08%）が収益を支えたと説明している。背景：自己資本比率（自己資本÷総資産）は5.4%と銀行業態特有の水準で、資本の厚みは代替指標のCET1比率（APRA Level 2）12.0%（FY2024・FY2025とも12.3%）で見る。営業CFは貸出・預金等の資金フローで大きく振れ、FY2026は65.0億AUDの流出だった。次に見る点：CET1比率、純金利マージン、貸倒引当（信用コスト）の推移を確認する。",
+   "latestPeriod": "FY2026（2026年6月期）",
+   "accounting": "IFRS（オーストラリア、AASB）",
+   "fiscalYearEnd": "6月期（6月30日決算）",
    "sources": [
+    {
+     "title": "Commonwealth Bank FY26 Results（2026年8月12日発表、ASX/NZX開示PDF）",
+     "date": "2026-08-12",
+     "url": "https://api.nzx.com/public/announcement/477705/attachment/474350/477705-474350.pdf"
+    },
+    {
+     "title": "stocksxray「CBA Dividend History」FY2022–FY2026結果表（2026年次報告書に基づく集計、2026-12-25確認）",
+     "date": "2026-12-25",
+     "url": "https://www.stocksxray.com/blog/cba-dividend"
+    },
+    {
+     "title": "AlphaSpread「Commonwealth Bank Cash Flow Statement」（総資産・自己資本・営業CFの集計、2026-12-25確認）",
+     "date": "2026-12-25",
+     "url": "https://www.alphaspread.com/security/asx/cba/financials/cash-flow-statement/net-change-in-cash"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "CET1比率（APRA Level 2）と純金利マージン、信用コストの推移を確認する。",
+   "metrics": {
+    "revenue": "30.2 十億豪ドル",
+    "netIncome": "10.9 十億豪ドル",
+    "equityRatio": "5.4%",
+    "operatingCF": "-6.5 十億豪ドル",
+    "cet1Ratio": "12.0%"
+   },
+   "history": [
+    {
+     "period": "FY2024",
+     "revenue": 27174,
+     "netIncome": 9394,
+     "equityRatio": 5.8,
+     "operatingCF": -25623
+    },
+    {
+     "period": "FY2025",
+     "revenue": 28465,
+     "netIncome": 10116,
+     "equityRatio": 5.8,
+     "operatingCF": -825
+    },
+    {
+     "period": "FY2026",
+     "revenue": 30224,
+     "netIncome": 10866,
+     "equityRatio": 5.4,
+     "operatingCF": -6503
+    }
+   ],
+   "historyUnit": "百万豪ドル",
+   "dataNote": "2026-12-25確認。revenueは営業収益（cash basis・継続事業）、netIncomeは法定純利益（株主持分帰属、非継続事業含む）で定義が異なる。営業利益は銀行業のため省略し、代替としてCET1比率をcommentary・metricsに記載。equityRatioは自己資本÷総資産（集計値から算出）。営業CFは法定キャッシュ・フロー計算書の営業活動によるキャッシュ・フローで、貸出・預金等の資金フローにより変動が大きい。一次資料は年次報告書。"
   },
   {
    "id": "WELL",
@@ -4157,38 +4205,142 @@
    "name": "Allianz（アリアンツ）",
    "code": "ALV.DE",
    "group": "ドイツ・金融",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。ドイツの金融銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。ドイツの保険・資産運用グループで、損害保険、生命・健康保険、資産運用（PIMCO・AllianzGI）を展開し、報告通貨はユーロ（EUR）。保険業のため営業利益はhistoryに表示せず、会社公表の営業利益（operating profit）とSolvency II比率を代替指標とする。",
+   "commentary": "数字：総事業量（total business volume）は1,617億EUR→1,798億EUR→1,869億EUR、純利益（連結）は90.3億EUR→105.4億EUR→114.3億EURと増えた。理由：代替指標の営業利益（operating profit）は147.5億EUR→160.2億EUR→173.7億EURで、会社はFY2025について全セグメントの寄与と損害保険のコンバインド・レシオ改善（93.8%→93.4%→92.2%）を説明している。背景：自己資本比率（株主資本÷総資産）は6.1%と保険業態特有の水準で、資本の厚みはSolvency II比率218%（2023年末206%、2024年末209%）で見る。営業CFは332.1億EURの流入だった。次に見る点：営業利益のセグメント別内訳、コンバインド・レシオ、Solvency II比率の推移を確認する。",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "accounting": "IFRS（EU、IFRS 9/17適用）",
+   "fiscalYearEnd": "12月期（12月31日決算）",
    "sources": [
+    {
+     "title": "Allianz 4Q and 12M 2025 Earnings Release（2026年2月26日発表）",
+     "date": "2026-02-26",
+     "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2025-4q/4q-2025-earnings-release-allianz.pdf"
+    },
+    {
+     "title": "Allianz「Financial statements」連結貸借対照表・損益計算書（Annual Report 2025、2026年3月13日更新）",
+     "date": "2026-03-13",
+     "url": "https://www.allianz.com/en/investor_relations/results-reports/financial-statements.html"
+    },
+    {
+     "title": "TickerStat「Allianz SE Operating Cash Flow」（公式開示に基づく集計、2026-12-10更新）",
+     "date": "2026-12-10",
+     "url": "https://tickerstat.com/ALV-XETRA/operating-cash-flow"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "営業利益（operating profit）のセグメント別内訳、コンバインド・レシオ、Solvency II比率の推移を確認する。",
+   "metrics": {
+    "revenue": "186.9 十億ユーロ",
+    "netIncome": "11.4 十億ユーロ",
+    "equityRatio": "6.1%",
+    "operatingCF": "33.2 十億ユーロ",
+    "operatingProfitAlternative": "17.4 十億ユーロ",
+    "solvencyIIRatio": "218%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 161700,
+     "netIncome": 9032,
+     "equityRatio": 5.9,
+     "operatingCF": 24462
+    },
+    {
+     "period": "FY2024",
+     "revenue": 179778,
+     "netIncome": 10540,
+     "equityRatio": 5.8,
+     "operatingCF": 31903
+    },
+    {
+     "period": "FY2025",
+     "revenue": 186938,
+     "netIncome": 11430,
+     "equityRatio": 6.1,
+     "operatingCF": 33209
+    }
+   ],
+   "historyUnit": "百万ユーロ",
+   "dataNote": "2026-12-25確認。revenueは会社公表の総事業量（total business volume）で、IFRSの保険収益等とは異なる。netIncomeは連結純利益（非支配持分含む）。営業利益は保険業のためhistoryでは省略し、代替として会社公表の営業利益（operating profit）とSolvency II比率をcommentary・metricsに記載。equityRatioは株主資本÷総資産。一次資料はAnnual Report 2025。"
   },
   {
    "id": "ORCL",
    "name": "Oracle（オラクル）",
    "code": "ORCL",
    "group": "米国・情報技術",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。米国の情報技術銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。データベース、クラウド（インフラ・アプリケーション）、業務ソフトウェアを展開する米国の情報技術企業で、報告通貨は米ドル（USD）。",
+   "commentary": "数字：売上高は529.6億ドル→574.0億ドル→673.6億ドルへ拡大し、営業利益率は29.0%→30.8%→30.6%、純利益は170.9億ドル、営業CFは319.8億ドルだった。理由：会社はFY2026について、クラウド収益が340.0億ドル（前年比39%増）と伸び、ソフトウェア収益は245.4億ドル（同1%減）だったと説明している。背景：設備投資が556.6億ドルと大きくフリーキャッシュフローはマイナス236.9億ドルで、総資産の増加とあわせて自己資本比率は16.2%（FY2024は6.2%）にとどまる。次に見る点：クラウド収益の伸び、設備投資と借入・自己資本比率のバランス、営業CFの推移を確認する。営業利益率＝営業利益÷売上高×100、自己資本比率＝自己資本÷総資産×100で計算。",
+   "latestPeriod": "FY2026（2026年5月期）",
+   "accounting": "米国基準",
+   "fiscalYearEnd": "5月期（5月31日決算）",
    "sources": [
+    {
+     "title": "Oracle FY2026決算発表（2026年6月10日、Form 8-K Exhibit 99.1）",
+     "date": "2026-06-10",
+     "url": "https://app.quotemedia.com/data/downloadFiling?webmasterId=90423&ref=320122878&type=PDF&symbol=ORCL&cdn=fa4255060954e0d1f2cc793417768826&companyName=Oracle+Corporation&formType=8-K&formDescription=Current+report+pursuant+to+Section+13+or+15%28d%29&dateFiled=2026-06-10"
+    },
+    {
+     "title": "krishnaanubhav.com「Oracle Financials」（SEC 10-Kに基づく集計、2026-10-24取得）",
+     "date": "2026-10-24",
+     "url": "https://krishnaanubhav.com/companies/orcl/"
+    },
+    {
+     "title": "Zacks「Oracle Balance Sheet」（総資産・自己資本の集計、2026-12-25確認）",
+     "date": "2026-12-25",
+     "url": "https://www.zacks.com/stock/quote/ORCL/balance-sheet?icid=SITE_SECTION-SUB_SECTION-quote_nav_tracking-zcom-left_subnav_quote_navbar-balance_sheet"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "次期10-Kでクラウド収益、設備投資、営業CF、自己資本比率の推移を確認する。",
+   "metrics": {
+    "revenue": "67.4 十億米ドル",
+    "operatingProfit": "20.6 十億米ドル",
+    "operatingMargin": "30.6%",
+    "netIncome": "17.1 十億米ドル",
+    "equityRatio": "16.2%",
+    "operatingCF": "32.0 十億米ドル"
+   },
+   "history": [
+    {
+     "period": "FY2024",
+     "revenue": 52961,
+     "operatingProfit": 15353,
+     "operatingMargin": 29.0,
+     "netIncome": 10467,
+     "equityRatio": 6.2,
+     "operatingCF": 18673
+    },
+    {
+     "period": "FY2025",
+     "revenue": 57399,
+     "operatingProfit": 17678,
+     "operatingMargin": 30.8,
+     "netIncome": 12443,
+     "equityRatio": 12.2,
+     "operatingCF": 20821
+    },
+    {
+     "period": "FY2026",
+     "revenue": 67357,
+     "operatingProfit": 20606,
+     "operatingMargin": 30.6,
+     "netIncome": 17087,
+     "equityRatio": 16.2,
+     "operatingCF": 31977
+    }
+   ],
+   "historyUnit": "百万米ドル",
+   "dataNote": "2026-12-25確認。FY2026の10-Kは2026年6月22日提出。equityRatioは株主持分÷総資産（集計値から算出）。"
   },
   {
    "id": "APH",
@@ -4405,133 +4557,451 @@
    "name": "Toronto-Dominion Bank",
    "code": "TD.TO",
    "group": "カナダ・金融",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。カナダの金融銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。カナダの大手総合銀行で、カナダ個人・商業銀行、米国銀行、ウェルスマネジメント・保険、ホールセール銀行を展開し、報告通貨はカナダドル（CAD）。銀行業のため営業利益の概念はなく、総収益と純利益で見る。",
+   "commentary": "数字：総収益は572.2億CAD→677.8億CAD→660.1億CAD、純利益は88.4億CAD→205.4億CAD→171.1億CADと大きく振れた。理由：FY2024は米国のマネーロンダリング関連調査の解決に伴う引当（42.3億CAD）が利益を押し下げ、FY2025はCharles Schwab株式売却益（税引前89.8億CAD）が収益・利益を押し上げたためで、会社公表の調整後純利益は142.8億CAD→150.3億CAD→172.7億CADと推移している。背景：自己資本比率（自己資本÷総資産）は5.9%と銀行業態特有の水準で、資本の厚みは代替指標のCET1比率14.0%（FY2024は13.1%、FY2025は14.7%）で見る。営業CFは貸出・預金・トレーディング等の資金フローで大きく振れ、FY2026は194.2億CADの流入、FY2025は696.5億CADの流出だった。次に見る点：CET1比率、信用コスト（PCL、FY2026は40.1億CAD）、調整後純利益の推移を確認する。",
+   "latestPeriod": "FY2026（2026年10月期）",
+   "accounting": "IFRS（カナダ）",
+   "fiscalYearEnd": "10月期（10月31日決算）",
    "sources": [
+    {
+     "title": "TD Bank Group 2026 Annual Report 財務諸表（SEC Form 40-F Exhibit 99.3、2026年12月2日承認）",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000100/ex993.htm"
+    },
+    {
+     "title": "corpdigest「TD Bank Financial Statements」（Form 40-Fに基づくFY2024総収益・純利益等の集計、2026-12-25確認）",
+     "date": "2026-12-25",
+     "url": "https://corpdigest.com/company/td-bank/financials"
+    },
+    {
+     "title": "AlphaSpread「Toronto-Dominion Bank Cash from Operating Activities」（営業CFの集計、2026-12-25確認）",
+     "date": "2026-12-25",
+     "url": "https://www.alphaspread.com/security/tsx/td/financials/cash-flow-statement/cash-from-operating-activities"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "CET1比率と信用コスト（PCL）、調整後純利益の推移を確認する。",
+   "metrics": {
+    "revenue": "66.0 十億カナダドル",
+    "netIncome": "17.1 十億カナダドル",
+    "equityRatio": "5.9%",
+    "operatingCF": "19.4 十億カナダドル",
+    "cet1Ratio": "14.0%"
+   },
+   "history": [
+    {
+     "period": "FY2024",
+     "revenue": 57223,
+     "netIncome": 8842,
+     "equityRatio": 5.6,
+     "operatingCF": 54937
+    },
+    {
+     "period": "FY2025",
+     "revenue": 67777,
+     "netIncome": 20538,
+     "equityRatio": 6.1,
+     "operatingCF": -69646
+    },
+    {
+     "period": "FY2026",
+     "revenue": 66010,
+     "netIncome": 17112,
+     "equityRatio": 5.9,
+     "operatingCF": 19421
+    }
+   ],
+   "historyUnit": "百万カナダドル",
+   "dataNote": "2026-12-25確認。revenueは総収益（純利息収入＋非利息収入）、netIncomeは報告ベース純利益。営業利益は銀行業のため省略し、代替としてCET1比率をcommentary・metricsに記載。equityRatioは自己資本÷総資産。営業CFは資金フロー要因で変動が大きい。一次資料は年次報告書・SEC Form 40-F。"
   },
   {
    "id": "NEE",
    "name": "NextEra Energy",
    "code": "NEE",
    "group": "米国・公益事業",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。米国の公益事業銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。電力・再生可能エネルギー発電を手がける米国の公益事業大手で、フロリダの電力事業と風力・太陽光等の発電事業を展開する。",
+   "commentary": "数字：売上高はFY2024の235億ドルからFY2025に258億ドルへ増え、営業利益率は31.8%から32.1%へ小幅に上昇したが、FY2023の41.3%には届いていない。純利益は68億ドル、営業CFは125億ドルで純利益を上回った。理由・背景：集計上、売上高はFY2023比でも増加した一方、営業利益はFY2023の102億ドルを下回っており、公益事業として設備投資に伴う資産・負債の規模が大きい（総資産2,127億ドル、自己資本比率25.7%）。次に見る点：売上高の伸びが営業利益率の回復につながるか、営業CFと設備投資のバランスを確認する。 営業利益率＝営業利益÷売上高×100、自己資本比率＝自己資本÷総資産×100で計算。決算期・会計基準が異なるため、他社との単純比較には注意。",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/NEE"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
+   "metrics": {
+    "revenue": "25.8 十億米ドル",
+    "netIncome": "6.8 十億米ドル",
+    "operatingCF": "12.5 十億米ドル",
+    "operatingProfit": "8.3 十億米ドル",
+    "operatingMargin": "32.1%",
+    "equityRatio": "25.7%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 24800.0,
+     "operatingProfit": 10237.0,
+     "operatingMargin": 41.3,
+     "netIncome": 7310.0,
+     "equityRatio": 26.7,
+     "operatingCF": 11301.0
+    },
+    {
+     "period": "FY2024",
+     "revenue": 23500.0,
+     "operatingProfit": 7479.0,
+     "operatingMargin": 31.8,
+     "netIncome": 6946.0,
+     "equityRatio": 26.3,
+     "operatingCF": 13260.0
+    },
+    {
+     "period": "FY2025",
+     "revenue": 25800.0,
+     "operatingProfit": 8280.0,
+     "operatingMargin": 32.1,
+     "netIncome": 6835.0,
+     "equityRatio": 25.7,
+     "operatingCF": 12485.0
+    }
+   ],
+   "historyUnit": "百万米ドル"
   },
   {
    "id": "UNP",
    "name": "Union Pacific",
    "code": "UNP",
    "group": "米国・資本財・サービス",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。米国の資本財・サービス銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。米国西部を中心に貨物鉄道輸送を行う大手鉄道会社。",
+   "commentary": "数字：売上高はFY2023の241億ドルからFY2025に245億ドルへ緩やかに増え、営業利益率は37.7%から40.2%へ上昇した。純利益は71億ドル、営業CFは93億ドル。理由・背景：集計上、売上高の伸びは小さい一方で利益率が高水準で推移しており、自己資本比率は26.5%である。次に見る点：40%前後の営業利益率と営業CFの水準が維持されるかを確認する。 営業利益率＝営業利益÷売上高×100、自己資本比率＝自己資本÷総資産×100で計算。決算期・会計基準が異なるため、他社との単純比較には注意。",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/UNP"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
+   "metrics": {
+    "revenue": "24.5 十億米ドル",
+    "netIncome": "7.1 十億米ドル",
+    "operatingCF": "9.3 十億米ドル",
+    "operatingProfit": "9.8 十億米ドル",
+    "operatingMargin": "40.2%",
+    "equityRatio": "26.5%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 24119.0,
+     "operatingProfit": 9082.0,
+     "operatingMargin": 37.7,
+     "netIncome": 6379.0,
+     "equityRatio": 22.0,
+     "operatingCF": 8379.0
+    },
+    {
+     "period": "FY2024",
+     "revenue": 24250.0,
+     "operatingProfit": 9713.0,
+     "operatingMargin": 40.1,
+     "netIncome": 6747.0,
+     "equityRatio": 24.9,
+     "operatingCF": 9346.0
+    },
+    {
+     "period": "FY2025",
+     "revenue": 24510.0,
+     "operatingProfit": 9846.0,
+     "operatingMargin": 40.2,
+     "netIncome": 7138.0,
+     "equityRatio": 26.5,
+     "operatingCF": 9290.0
+    }
+   ],
+   "historyUnit": "百万米ドル"
   },
   {
    "id": "BLK",
    "name": "BlackRock",
    "code": "BLK",
    "group": "米国・金融",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。米国の金融銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。世界最大級の資産運用会社で、iShares等のETFや機関投資家・個人向け運用サービスを提供する。営業利益が開示上定義できるため金融業態でも営業利益を表示する。",
+   "commentary": "数字：売上高はFY2023の179億ドルからFY2025に242億ドルへ拡大したが、営業利益率は37.1%（FY2024）から29.1%へ低下し、純利益も64億ドルから56億ドルへ減った。営業CFは39億ドル。理由・背景：集計上、売上高の伸びに対して営業利益が減少しており、総資産は1,700億ドルへ増え自己資本比率は32.9%となった。次に見る点：売上高の増加が利益率の回復を伴うか、営業CFの推移を確認する。 営業利益率＝営業利益÷売上高×100、自己資本比率＝自己資本÷総資産×100で計算。決算期・会計基準が異なるため、他社との単純比較には注意。",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/BLK"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
+   "metrics": {
+    "revenue": "24.2 十億米ドル",
+    "netIncome": "5.6 十億米ドル",
+    "operatingCF": "3.9 十億米ドル",
+    "operatingProfit": "7.0 十億米ドル",
+    "operatingMargin": "29.1%",
+    "equityRatio": "32.9%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 17859.0,
+     "operatingProfit": 6275.0,
+     "operatingMargin": 35.1,
+     "netIncome": 5502.0,
+     "equityRatio": 31.9,
+     "operatingCF": 4165.0
+    },
+    {
+     "period": "FY2024",
+     "revenue": 20407.0,
+     "operatingProfit": 7574.0,
+     "operatingMargin": 37.1,
+     "netIncome": 6369.0,
+     "equityRatio": 34.3,
+     "operatingCF": 4956.0
+    },
+    {
+     "period": "FY2025",
+     "revenue": 24216.0,
+     "operatingProfit": 7045.0,
+     "operatingMargin": 29.1,
+     "netIncome": 5553.0,
+     "equityRatio": 32.9,
+     "operatingCF": 3927.0
+    }
+   ],
+   "historyUnit": "百万米ドル"
   },
   {
    "id": "PFE",
    "name": "Pfizer（ファイザー）",
    "code": "PFE",
    "group": "米国・ヘルスケア",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。米国のヘルスケア銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。医薬品・ワクチンを展開する米国の製薬企業で、報告通貨は米ドル（USD）。10-Kに営業利益の表示がないため、総収益からOther (income)/deductions以外の費用を差し引いた額を営業利益として算出する。",
+   "commentary": "数字：売上高は595.5億ドル→636.3億ドル→625.8億ドル、営業利益（算出値）は12.8億ドル→124.1億ドル→142.4億ドルで営業利益率は2.1%→19.5%→22.8%、純利益は77.7億ドル、営業CFは117.0億ドルだった。理由：売上原価率はFY2023の41.9%からFY2025に25.7%へ低下した一方、Other (income)/deductionsは67.2億ドルの費用となり、税引前利益は75.2億ドルにとどまった。背景：COVID-19関連製品の需要変動が売上高の水準を左右してきた経緯があり、自己資本比率は41.5%だった。次に見る点：製品別売上高、Other (income)/deductionsの内訳、営業CFと自己資本比率の推移を確認する。営業利益率＝営業利益÷売上高×100、自己資本比率＝自己資本÷総資産×100で計算。",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月期（12月31日決算）",
    "sources": [
+    {
+     "title": "Pfizer 2025 Form 10-K（2026年2月26日提出、SEC EDGAR本文）",
+     "date": "2026-02-26",
+     "url": "https://app.edgar.tools/filing/78003/0000078003-26-000026/pfe-20251231.htm"
+    },
+    {
+     "title": "globalbankingandfinance「Pfizer Annual Report」（10-Kに基づく総資産・自己資本等の集計、2026-12-25確認）",
+     "date": "2026-12-25",
+     "url": "https://www.globalbankingandfinance.com/markets/pfe/annual-report/"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "次期10-Kで製品別売上高、Other (income)/deductionsの内訳、営業CF、自己資本比率の推移を確認する。",
+   "metrics": {
+    "revenue": "62.6 十億米ドル",
+    "operatingProfit": "14.2 十億米ドル",
+    "operatingMargin": "22.8%",
+    "netIncome": "7.8 十億米ドル",
+    "equityRatio": "41.5%",
+    "operatingCF": "11.7 十億米ドル"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 59553,
+     "operatingProfit": 1280,
+     "operatingMargin": 2.1,
+     "netIncome": 2119,
+     "equityRatio": 39.3,
+     "operatingCF": 8700
+    },
+    {
+     "period": "FY2024",
+     "revenue": 63627,
+     "operatingProfit": 12411,
+     "operatingMargin": 19.5,
+     "netIncome": 8031,
+     "equityRatio": 41.3,
+     "operatingCF": 12744
+    },
+    {
+     "period": "FY2025",
+     "revenue": 62579,
+     "operatingProfit": 14244,
+     "operatingMargin": 22.8,
+     "netIncome": 7771,
+     "equityRatio": 41.5,
+     "operatingCF": 11704
+    }
+   ],
+   "historyUnit": "百万米ドル",
+   "dataNote": "2026-12-25確認。operatingProfitは10-K表示項目ではなく、総収益－（売上原価＋販売・情報・管理費＋研究開発費＋取得IPR&D費＋無形資産償却＋再編・買収関連費用）の算出値（税引前利益＋Other (income)/deductionsと一致）。netIncomeは普通株主持分帰属。equityRatioは株主持分÷総資産（集計値から算出）。"
   },
   {
    "id": "QCOM",
    "name": "Qualcomm",
    "code": "QCOM",
    "group": "米国・情報技術",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。米国の情報技術銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。スマートフォン向け半導体（SoC等）と通信技術ライセンスを手がける半導体企業。",
+   "commentary": "売上高はFY2025の443億ドルからFY2026に431億ドルへやや減り、営業利益率も27.9%から20.1%へ低下した。純利益は税金費用がマイナス表示となった影響を含み136億ドル、営業CFは111億ドル。自己資本比率は自己資本÷総資産で50.0%。 営業利益率＝営業利益÷売上高×100、自己資本比率＝自己資本÷総資産×100で計算。決算期・会計基準が異なるため、他社との単純比較には注意。",
+   "latestPeriod": "FY2026（2026年9月期）",
+   "accounting": "米国基準",
+   "fiscalYearEnd": "9月末",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による）",
+     "date": "2026-12-24",
+     "url": "https://technofundaglobal.com/company/QCOM"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
+   "metrics": {
+    "revenue": "43.1 十億米ドル",
+    "netIncome": "13.6 十億米ドル",
+    "operatingCF": "11.1 十億米ドル",
+    "operatingProfit": "8.7 十億米ドル",
+    "operatingMargin": "20.1%",
+    "equityRatio": "50.0%"
+   },
+   "history": [
+    {
+     "period": "FY2024",
+     "revenue": 38962.0,
+     "operatingProfit": 10071.0,
+     "operatingMargin": 25.8,
+     "netIncome": 10142.0,
+     "equityRatio": 47.6,
+     "operatingCF": 12202.0
+    },
+    {
+     "period": "FY2025",
+     "revenue": 44284.0,
+     "operatingProfit": 12355.0,
+     "operatingMargin": 27.9,
+     "netIncome": 5541.0,
+     "equityRatio": 42.3,
+     "operatingCF": 14012.0
+    },
+    {
+     "period": "FY2026",
+     "revenue": 43120.0,
+     "operatingProfit": 8658.0,
+     "operatingMargin": 20.1,
+     "netIncome": 13628.0,
+     "equityRatio": 50.0,
+     "operatingCF": 11145.0
+    }
+   ],
+   "historyUnit": "百万米ドル"
   },
   {
    "id": "ADI",
    "name": "Analog Devices",
    "code": "ADI",
    "group": "米国・情報技術",
-   "status": "registered",
-   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。米国の情報技術銘柄として登録。決算3期データは未登録。",
-   "commentary": "組入上位銘柄として登録済み。決算3期データと解説は今後登録する。",
-   "latestPeriod": "未登録",
-   "accounting": "未確認（登録のみ）",
-   "fiscalYearEnd": "未確認",
+   "status": "analyzed",
+   "overview": "構成比率 約0.2%（ACWI連動ETF保有集計2026-12-15（0.1%刻み丸め、ファンド実組入ではない））。アナログ・ミックスドシグナル半導体メーカーで、産業・自動車・通信向け等に製品を提供する。",
+   "commentary": "売上高はFY2024の94億ドルからFY2026に152億ドルへ拡大し、営業利益率も21.6%から38.6%へ上昇した。純利益は50億ドル、営業CFは62億ドル。自己資本比率は自己資本÷総資産で65.8%。 営業利益率＝営業利益÷売上高×100、自己資本比率＝自己資本÷総資産×100で計算。決算期・会計基準が異なるため、他社との単純比較には注意。",
+   "latestPeriod": "FY2026（2026年10月期）",
+   "accounting": "米国基準",
+   "fiscalYearEnd": "10月末〜11月初",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による）",
+     "date": "2026-12-24",
+     "url": "https://technofundaglobal.com/company/ADI"
+    },
     {
      "title": "iShares MSCI ACWI ETF保有リスト集計（Tenet、2026-12-15時点・上位100）",
      "date": "2026-12-15",
      "url": "https://tenetinvesting.com/etf/ACWI/holdings"
     }
-   ]
+   ],
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
+   "metrics": {
+    "revenue": "15.2 十億米ドル",
+    "netIncome": "5.0 十億米ドル",
+    "operatingCF": "6.2 十億米ドル",
+    "operatingProfit": "5.9 十億米ドル",
+    "operatingMargin": "38.6%",
+    "equityRatio": "65.8%"
+   },
+   "history": [
+    {
+     "period": "FY2024",
+     "revenue": 9427.0,
+     "operatingProfit": 2033.0,
+     "operatingMargin": 21.6,
+     "netIncome": 1635.0,
+     "equityRatio": 72.9,
+     "operatingCF": 3853.0
+    },
+    {
+     "period": "FY2025",
+     "revenue": 11020.0,
+     "operatingProfit": 2932.0,
+     "operatingMargin": 26.6,
+     "netIncome": 2267.0,
+     "equityRatio": 70.5,
+     "operatingCF": 4812.0
+    },
+    {
+     "period": "FY2026",
+     "revenue": 15179.0,
+     "operatingProfit": 5858.0,
+     "operatingMargin": 38.6,
+     "netIncome": 4997.0,
+     "equityRatio": 65.8,
+     "operatingCF": 6186.0
+    }
+   ],
+   "historyUnit": "百万米ドル"
   },
   {
    "id": "TTE.PA",

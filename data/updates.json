@@ -4,6 +4,12 @@
    "date": "2026-12-25",
    "companyId": "",
    "companyName": "",
+   "summary": "登録済み上位銘柄のうち10社（Commonwealth Bank of Australia、Allianz（アリアンツ）、Oracle（オラクル）、Toronto-Dominion Bank、NextEra Energy、Union Pacific、BlackRock、Pfizer（ファイザー）、Qualcomm、Analog Devices）に過去3期データと解説を登録し分析済みにした。米国5社はS&P500サイトと同出典・同数値（単位は百万に換算）、銀行・保険は営業利益を省略し代替指標を注記。"
+  },
+  {
+   "date": "2026-12-25",
+   "companyId": "",
+   "companyName": "",
    "summary": "登録済み上位銘柄のうち10社（Merck & Co.（メルク）、Home Depot、UnitedHealth Group、Philip Morris International、Bank of America、Intel（インテル）、Arista Networks、Royal Bank of Canada、Shopify、BHP Group）に過去3期データと解説を登録し分析済みにした。米国7社はS&P500サイトと同出典・同数値（単位は百万に換算）、Royal Bank of Canadaは銀行業のため営業利益を省略しCET1比率を代替注記、BHP Groupは6月期・米ドル報告を明記。"
   },
   {
