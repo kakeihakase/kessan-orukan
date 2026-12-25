@@ -1,6 +1,12 @@
 {
  "updates": [
   {
+   "date": "2026-12-26",
+   "companyId": "",
+   "companyName": "",
+   "summary": "登録済み上位銘柄のうち9社（MediaTek（聯発科技）、Iberdrola、Banco Santander、TotalEnergies、AT&T、TJX Companies、Deere & Company、Charles Schwab、ConocoPhillips）に過去3期データと解説を登録し分析済みにした。AT&T・TJX Companies・Deere & Company・Charles Schwab・ConocoPhillipsはS&P500サイトと同出典・同数値の転記（historyは百万米ドルに換算）、Banco Santanderは銀行のため営業利益を省略。"
+  },
+  {
    "date": "2026-12-25",
    "companyId": "",
    "companyName": "",
